@@ -20,12 +20,6 @@ Use this wiki to quickly find modules by in-game category and check each module�
 
 - [[Commands]]
 
-## Category overview
-
-- **TrouserStreak** — 48 modules
-- **TrouserHunting** — 13 modules
-- **TrouserOP/Creative** — 19 modules
-
 ## Requirements
 
 - Meteor Client https://meteorclient.com/
