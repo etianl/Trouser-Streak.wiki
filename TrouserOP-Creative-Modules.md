@@ -33,6 +33,7 @@ This page covers the **TrouserOP/Creative** module category from the Meteor Clie
 
 ### T–Z
 
+- [UUIDBan](#uuidban)
 - [Voider+](#voider)
 
 ---
@@ -484,6 +485,20 @@ Uses operator commands to teleport you to each player online one by one at the p
 Runs a set of operator commands to disable a server and cover up the tracks of the kill command. (Credits to etianl :D) **OPERATOR**
 
 [Back to top](#trouseropcreative)
+
+---
+
+## UUIDBan
+
+Uses funny Operator level commands to ban a player.
+
+- First, the target player gets kicked.
+- Then after a delay an entity is created using /summon with their UUID. **This prevents the targeted player from joining back until that entity is killed by /kill.**
+
+You can choose a target player by either right clicking on them, or by typing in their name. There is also an option to execute commands for all players simultaneously.
+Commands are executed by either pressing the attackKey, or on a tick delay if that is disabled.
+
+Originally created by KI10, modified heavily by etianl. Thank you to KI10 for the new ban method! **OPERATOR**
 
 ---
 
