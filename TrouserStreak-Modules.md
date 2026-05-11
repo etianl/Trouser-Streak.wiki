@@ -571,36 +571,17 @@ It's just the regular Nuker module from Meteor client, customized to only break 
 
 ## RemoteEnderChest
 
-This module allows you to store an ender chest GUI far away from the original chest, allowing you to store or take things out wherever. (Thank you to Mr. Skills93 for the idea. Credits to etianl for the module. :D)
+This module allows you to store an ender chest GUI far away from the original chest, allowing you to store or take things out wherever.
 
 You can even destroy the ender chest and still retain it's menu!
 
-**Opening your inventory, pressing the Escape key, or transitioning through portals will close the GUI and break your link with the Ender Chest!!!**
+**Opening your inventory, exiting the Ender Chest GUI by not pressing the hotkey, or transitioning between worlds will close the GUI and break your link with the Ender Chest!!!**
 
-To allow normal player movement many controls had to be routed around this GUI.
-*This can make for some wacky behaviour sometimes*
+**Interacting with certain things like Crafting Tables, Anvils, Furnaces, Storage Blocks, and many other blocks will also break the link with the error: "Ender chest handler invalid".**
 
-**Video demonstration: https://www.youtube.com/watch?v=Bv48zq_w58Y**
+**Video demonstration (Kinda outdated): https://www.youtube.com/watch?v=Bv48zq_w58Y**
 
-**Keys that have been routed past the GUI currently:**
-- Meteor Module hotkeys
-- Attack/Mining
-- Use (kinda janky because we had to implement interactItem/Block/Entity)
-- Forward
-- Back
-- Left
-- Right
-- Jump
-- Sneak
-- Sprint
-- 1-9 keys for hotbar
-- Scroll Wheel up/down hotbar cycling
-  
-**Keys I would like to implement but HAVE NOT:**
-- SwapHand (default F)
-- DropItem (default Q)
-- Chat (default T)
-- Some of the F keys, I noticed F5 doesn't work.
+Thank you to Mr. Skills93 for the idea. Credits to etianl for the module. Also thank you to [JirkaMaster](https://github.com/JirkaMaster9) for vastly improving it!
 
 [Back to top](#trouserstreak-modules)
 
