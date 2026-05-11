@@ -300,7 +300,7 @@ Allows you to disable clipping of blocks when you are in a boat. Currently only 
 Overflows data in a book's title to cause dupes and chunk bans. (Credits to [Thorioum](https://github.com/Thorioum)!)
 
 <details>
-<summary><strong>Book And Quill Dupe works on server versions 1.20.6+</strong></summary>
+<summary><strong>Book And Quill Dupe only works in servers up to version 1.21, or Vanilla 1.21.1.+</strong></summary>
 
 | Setting | What it changes |
 |---|---|
