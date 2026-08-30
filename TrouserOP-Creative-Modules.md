@@ -40,7 +40,7 @@ This page covers the **TrouserOP/Creative** module category from the Meteor Clie
 
 ## Airstrike+
 
-Rains down entities from the sky. (Credits to Allah-Hack for the original, modified by etianl) **CREATIVEMODE**
+Rains down entities from the sky. (Credits to tax ewasiowon for the original, modified by etianl) **CREATIVEMODE**
 
 <details>
 <summary><strong>Settings</strong></summary>
@@ -240,7 +240,7 @@ Displays text across the screen of all the individuals who are online on a serve
 
 ## Boom+
 
-Throws entities or spawns them on the targeted block when you click (Credits to Allah-Hack for the original, modified by etianl) **CREATIVEMODE**
+Throws entities or spawns them on the targeted block when you click (Credits to tax ewasiowon for the original, modified by etianl) **CREATIVEMODE**
 
 <details>
 <summary><strong>Settings</strong></summary>
@@ -504,7 +504,7 @@ Originally created by KI10, modified heavily by etianl. Thank you to KI10 for th
 
 ## Voider+
 
-Runs /fill commands from the top down. (Credits to Allah-Hack for the original, modified by etianl) **OPERATOR**
+Runs /fill commands from the top down. (Credits to tax ewasiowon for the original, modified by etianl) **OPERATOR**
 
 ---
 
