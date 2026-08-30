@@ -589,7 +589,7 @@ Thank you to Mr. Skills93 for the idea. Credits to etianl for the module. Also t
 
 ## ShulkerDupe
 
-Duplicate the contents of a shulker when pressing "Dupe" in the shulker menu. Only works on Vanilla, Forge, and Fabric servers 1.19 and below. (Credits to Allah-Hack, I just made the buttons, and make it dupe slot1 as well.)
+Duplicate the contents of a shulker when pressing "Dupe" in the shulker menu. Only works on Vanilla, Forge, and Fabric servers 1.19 and below. (Credits to tax ewasiowon, I just made the buttons, and make it dupe slot1 as well.)
 
 [Back to top](#trouserstreak-modules)
 
